@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Model weights and logs
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+!outputs/eval/
+!outputs/infer/
+!outputs/badcases/
+outputs/eval/*
+!outputs/eval/.gitkeep
+outputs/infer/*
+!outputs/infer/.gitkeep
+outputs/badcases/*
+!outputs/badcases/.gitkeep
+runs/
+yolov8n.pt
+
+# Dataset and generated reports
+data/raw/images/*
+!data/raw/images/.gitkeep
+data/raw/labels/*
+!data/raw/labels/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/dataset_report/*
+!data/dataset_report/.gitkeep
+
+# Local temporary files
+*.log
+*.tmp
+
